@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="在墨爾本 Fitzroy 街角，Morrow & Moss 為你沖一杯好咖啡，留一段慢下來的時間。">
+  <title>Morrow & Moss — Coffee, slowly.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span>FITZROY, MELBOURNE</span>
+    <span class="announcement-note">好咖啡，慢慢來。每天 7:30 開始。</span>
+    <a href="#visit">來找我們 <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Morrow and Moss 首頁">
+      <span class="wordmark-name">morrow<span>&</span>moss</span>
+      <span class="wordmark-subtitle">COFFEE · MELBOURNE</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="開啟選單">
+      <span></span><span></span>
+    </button>
+    <nav class="navigation" id="primary-navigation" aria-label="主選單">
+      <a href="#story">我們的日常</a>
+      <a href="#menu">喝點什麼</a>
+      <a href="#visit">找到我們</a>
+      <a class="nav-cta" href="#visit">來坐坐 <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE CORNER IN FITZROY</p>
+        <h1 id="hero-title">A good day<br>starts <em>slowly.</em></h1>
+        <p class="hero-description">一杯認真沖煮的咖啡，一張曬得到早晨陽光的桌子。<br>在 Fitzroy 的日常裡，留一點時間給自己。</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">看看今日菜單 <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#story">認識 Morrow & Moss <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note">
+          <span class="note-mark">✳</span>
+          <span>在地烘焙・當季食材・每天新鮮出爐</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1500&q=85"
+          alt="咖啡師正將新鮮沖煮的咖啡倒入杯中"
+          fetchpriority="high"
+        >
+        <div class="image-caption"><span>37°48' S</span><span>FITZROY, VIC</span></div>
+        <div class="hero-sticker" aria-label="在墨爾本慢慢沖一杯">
+          <span>BREWED WITH</span>
+          <strong>♡</strong>
+          <span>IN MELBOURNE</span>
+        </div>
+      </div>
+      <span class="hero-index" aria-hidden="true">01 — 03</span>
+    </section>
+
+    <section class="intro-strip" aria-label="咖啡館理念">
+      <span>NOT JUST A COFFEE RUN</span>
+      <span class="strip-star" aria-hidden="true">✳</span>
+      <p>A neighbourhood table, for whatever kind of morning you’re having.</p>
+      <span class="strip-star" aria-hidden="true">✳</span>
+      <span>EST. 2019 · FITZROY</span>
+    </section>
+
+    <section class="story section-pad" id="story">
+      <div class="section-label"><span>01 / OUR LITTLE CORNER</span><span class="label-rule"></span></div>
+      <div class="story-grid">
+        <div class="story-heading reveal">
+          <p class="eyebrow">A PLACE TO PAUSE</p>
+          <h2>熟悉的街角，<br>剛好的<span>慢步調。</span></h2>
+        </div>
+        <div class="story-copy reveal">
+          <p>我們相信，日子不必總是匆匆忙忙。Morrow & Moss 是藏在 Fitzroy 巷弄裡的一間小咖啡館，為附近的人留一張桌子，也留一段不趕時間的早晨。</p>
+          <p>從熟悉的咖啡豆，到每週更換的季節小點，每一樣都想好好做好。簡單一點，用心多一點。</p>
+          <a class="text-link" href="#visit">來店裡認識我們 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="story-photos">
+        <figure class="story-photo story-photo-main reveal">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80" alt="陽光灑進溫暖舒適的咖啡館室內" loading="lazy">
+          <figcaption>OUR CORNER OF FITZROY <span>01</span></figcaption>
+        </figure>
+        <div class="story-aside reveal">
+          <figure class="story-photo story-photo-small">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="桌上的咖啡與剛出爐的點心" loading="lazy">
+            <figcaption>MADE FRESH, EVERY MORNING <span>02</span></figcaption>
+          </figure>
+          <p class="handwritten">stay for<br>one more sip<span>↙</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-label"><span>02 / ON THE TABLE</span><span class="label-rule"></span></div>
+      <div class="menu-heading reveal">
+        <div>
+          <p class="eyebrow">GOOD THINGS, MADE WELL</p>
+          <h2>今天，想來點<span>什麼？</span></h2>
+        </div>
+        <p class="menu-intro">從早晨第一杯 flat white，<br>到午後剛出爐的香蕉麵包。</p>
+      </div>
+      <div class="menu-cards">
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80" alt="新鮮製作的奶咖啡" loading="lazy">
+            <span class="card-number">01</span>
+          </div>
+          <div class="menu-card-title"><h3>好好喝杯咖啡</h3><span>COFFEE, ALWAYS</span></div>
+          <p>自家配方的在地烘焙豆，濃縮、手沖或燕麥奶，都照你的喜好來。</p>
+          <span class="menu-card-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=80" alt="搭配新鮮水果的早午餐吐司" loading="lazy">
+            <span class="card-number">02</span>
+          </div>
+          <div class="menu-card-title"><h3>慢慢吃頓早午餐</h3><span>BRUNCH, NO RUSH</span></div>
+          <p>當季蔬果、在地好食材，為那些想多坐一會兒的早晨準備。</p>
+          <span class="menu-card-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80" alt="每日手工製作的巧克力點心" loading="lazy">
+            <span class="card-number">03</span>
+          </div>
+          <div class="menu-card-title"><h3>留點肚子給甜點</h3><span>BAKED IN-HOUSE</span></div>
+          <p>每天少量手作，櫃檯裡有什麼，就代表今天的好運氣。</p>
+          <span class="menu-card-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+      <p class="menu-footnote">* 菜單依季節與每日供應調整，過敏原資訊歡迎詢問店員。</p>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <div class="visit-photo">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=85" alt="墨爾本風格的咖啡館座位與吧台" loading="lazy">
+        <span class="visit-photo-tag">COME AS YOU ARE ☺</span>
+      </div>
+      <div class="visit-content">
+        <div class="section-label"><span>03 / COME ON IN</span><span class="label-rule"></span></div>
+        <p class="eyebrow">YOUR TABLE IS WAITING</p>
+        <h2>就在街角，<br>等你<span>來坐坐。</span></h2>
+        <p class="visit-description">帶本書、帶朋友，或只帶上剛睡醒的自己。我們在 Fitzroy 等你。</p>
+        <div class="visit-details">
+          <div class="detail-block">
+            <span class="detail-label">FIND US</span>
+            <address>214 Brunswick Street<br>Fitzroy VIC 3065, Australia</address>
+            <a class="text-link" href="https://maps.google.com/?q=214+Brunswick+Street+Fitzroy+VIC+3065" target="_blank" rel="noreferrer">Google 地圖 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="detail-block">
+            <span class="detail-label">COME BY</span>
+            <p>週一 — 週五 <span>7:30 — 15:00</span><br>週六 — 週日 <span>8:00 — 15:30</span></p>
+            <small>廚房最後點餐時間 14:00</small>
+          </div>
+        </div>
+        <a class="button button-dark visit-button" href="https://maps.google.com/?q=214+Brunswick+Street+Fitzroy+VIC+3065" target="_blank" rel="noreferrer">帶我去喝咖啡 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="wordmark footer-wordmark" href="#top" aria-label="回到頁首">
+        <span class="wordmark-name">morrow<span>&</span>moss</span>
+        <span class="wordmark-subtitle">COFFEE · MELBOURNE</span>
+      </a>
+      <p>Made for slow mornings<br>and the people who make them.</p>
+      <a class="back-to-top" href="#top">回到最上面 <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="current-year">2026</span> MORROW & MOSS. MADE WITH CARE.</span>
+      <span>214 BRUNSWICK ST, FITZROY · MELBOURNE</span>
+      <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
