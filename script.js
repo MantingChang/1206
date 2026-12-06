@@ -15,8 +15,8 @@ if (hero && heroImage && !reduceMotion.matches) {
 
   const updateParallax = () => {
     const scrollDistance = Math.max(0, window.scrollY - hero.offsetTop);
-    const maxOffset = window.matchMedia("(max-width: 650px)").matches ? 28 : 48;
-    const offset = Math.min(scrollDistance * 0.18, maxOffset);
+    const maxOffset = window.matchMedia("(max-width: 650px)").matches ? 80 : 112;
+    const offset = Math.min(scrollDistance * 0.32, maxOffset);
     heroImage.style.setProperty("--hero-parallax-y", `${offset.toFixed(2)}px`);
     animationFrame = null;
   };

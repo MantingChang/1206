@@ -122,7 +122,7 @@ h1, h2, h3, p { margin-top: 0; }
 .note-mark { color: #e1b990; font-size: 17px; }
 .hero-visual { position: absolute; inset: 0; z-index: 0; }
 .hero-image-frame { position: absolute; inset: 0; overflow: hidden; }
-.hero-image { position: absolute; top: -10%; left: 0; height: 120%; object-position: center; transform: translate3d(0, var(--hero-parallax-y, 0), 0); will-change: transform; }
+.hero-image { position: absolute; top: -20%; left: 0; height: 140%; object-position: center; transform: translate3d(0, var(--hero-parallax-y, 0), 0); will-change: transform; }
 .hero-image-frame::after { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(35, 24, 19, .78) 0%, rgba(35, 24, 19, .58) 43%, rgba(35, 24, 19, .12) 100%), linear-gradient(0deg, rgba(35, 24, 19, .22), transparent 38%); content: ""; pointer-events: none; }
 .hero-visual::after { position: absolute; inset: 12px; z-index: 3; border: 1px solid rgba(255,255,255,.4); content: ""; pointer-events: none; }
 .image-caption { position: absolute; right: 12px; bottom: 12px; left: 12px; z-index: 2; display: flex; justify-content: space-between; padding: 13px 15px; color: white; font-size: 8px; letter-spacing: .16em; }
