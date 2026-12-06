@@ -6,6 +6,32 @@ if (year) {
   year.textContent = new Date().getFullYear();
 }
 
+const hero = document.querySelector(".hero");
+const heroImage = document.querySelector(".hero-image");
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+if (hero && heroImage && !reduceMotion.matches) {
+  let animationFrame = null;
+
+  const updateParallax = () => {
+    const scrollDistance = Math.max(0, window.scrollY - hero.offsetTop);
+    const maxOffset = window.matchMedia("(max-width: 650px)").matches ? 28 : 48;
+    const offset = Math.min(scrollDistance * 0.18, maxOffset);
+    heroImage.style.setProperty("--hero-parallax-y", `${offset.toFixed(2)}px`);
+    animationFrame = null;
+  };
+
+  const requestParallaxUpdate = () => {
+    if (animationFrame === null) {
+      animationFrame = window.requestAnimationFrame(updateParallax);
+    }
+  };
+
+  window.addEventListener("scroll", requestParallaxUpdate, { passive: true });
+  window.addEventListener("resize", requestParallaxUpdate);
+  updateParallax();
+}
+
 if (menuToggle && navigation) {
   menuToggle.addEventListener("click", () => {
     const isOpen = menuToggle.getAttribute("aria-expanded") === "true";

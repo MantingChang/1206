@@ -119,8 +119,9 @@ h1, h2, h3, p { margin-top: 0; }
 .hero-note { display: flex; align-items: center; gap: 11px; margin-top: 64px; color: var(--ink-soft); font-size: 9px; letter-spacing: .04em; }
 .note-mark { color: var(--accent); font-size: 17px; }
 .hero-visual { height: min(41vw, 520px); min-height: 390px; position: relative; }
-.hero-image { object-position: center; }
-.hero-visual::after { position: absolute; inset: 12px; border: 1px solid rgba(255,255,255,.55); content: ""; pointer-events: none; }
+.hero-image-frame { position: absolute; inset: 0; overflow: hidden; }
+.hero-image { position: absolute; top: -10%; left: 0; height: 120%; object-position: center; transform: translate3d(0, var(--hero-parallax-y, 0), 0); will-change: transform; }
+.hero-visual::after { position: absolute; inset: 12px; z-index: 1; border: 1px solid rgba(255,255,255,.55); content: ""; pointer-events: none; }
 .image-caption { position: absolute; right: 12px; bottom: 12px; left: 12px; z-index: 1; display: flex; justify-content: space-between; padding: 13px 15px; color: white; font-size: 8px; letter-spacing: .16em; }
 .hero-sticker {
   width: 99px;
@@ -335,4 +336,5 @@ h1, h2, h3, p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
+  .hero-image { transform: none; will-change: auto; }
 }
